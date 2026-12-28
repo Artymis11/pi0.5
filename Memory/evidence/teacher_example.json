@@ -1,0 +1,127 @@
+[
+  {
+    "goal": "Press all four buttons in random order, once each per group. Keep going without consecutive repeats.",
+    "source": "train",
+    "previous": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "feedback_clip": null,
+    "target_summary": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "teacher_distribution": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "teacher_intent": 0,
+    "motion_episode": 1
+  },
+  {
+    "goal": "Press all four buttons in random order, once each per group. Keep going without consecutive repeats.",
+    "source": "train",
+    "previous": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "feedback_clip": 1,
+    "target_summary": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "teacher_distribution": [
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "teacher_intent": 1,
+    "motion_episode": 34
+  },
+  {
+    "goal": "Press all four buttons in random order, once each per group. Keep going without consecutive repeats.",
+    "source": "train",
+    "previous": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "feedback_clip": 34,
+    "target_summary": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "teacher_distribution": [
+      0.0,
+      0.0,
+      0.5,
+      0.5
+    ],
+    "teacher_intent": 2,
+    "motion_episode": 63
+  },
+  {
+    "goal": "Press all four buttons in random order, once each per group. Keep going without consecutive repeats.",
+    "source": "train",
+    "previous": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "feedback_clip": 63,
+    "target_summary": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "teacher_distribution": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "teacher_intent": 3,
+    "motion_episode": 89
+  },
+  {
+    "goal": "Press all four buttons in random order, once each per group. Keep going without consecutive repeats.",
+    "source": "train",
+    "previous": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "feedback_clip": 89,
+    "target_summary": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "teacher_distribution": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0
+    ],
+    "teacher_intent": 0,
+    "motion_episode": 0
+  }
+]

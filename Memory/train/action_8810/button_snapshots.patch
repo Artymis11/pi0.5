@@ -1,0 +1,11 @@
+--- a/openpi_checkpoint_snapshots.py
++++ b/openpi_checkpoint_snapshots.py
+@@ -17,6 +17,8 @@
+ 
+ def plan_inference_updates(final_update: int) -> set[int]:
+     """Cover the run with up to eight snapshots, including the final one."""
++    if final_update == 8810:
++        return {1000, 4000, 8810}
+     if final_update < 1:
+         raise ValueError("Checkpoint planning requires a positive training update count.")
+     interval = SNAPSHOT_SAVE_INTERVAL

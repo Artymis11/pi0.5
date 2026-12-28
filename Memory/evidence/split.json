@@ -1,0 +1,1798 @@
+{
+  "manifest_sha256": "0f620f4824033d096eb2931f9343b731f708e573e9bae07e31de65f770dc9a8b",
+  "formal_sections": 120,
+  "excluded": {
+    "color": "yellow",
+    "episode": 1,
+    "length": 474,
+    "peak_reach_frame": 202,
+    "loop_ms": 235.78
+  },
+  "examples": [
+    {
+      "split": "train",
+      "idx": 0,
+      "color": "pink",
+      "source_episode": 0,
+      "frames": [
+        249,
+        279,
+        309,
+        339,
+        369,
+        399
+      ],
+      "length": 572
+    },
+    {
+      "split": "train",
+      "idx": 1,
+      "color": "pink",
+      "source_episode": 1,
+      "frames": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "length": 533
+    },
+    {
+      "split": "train",
+      "idx": 2,
+      "color": "pink",
+      "source_episode": 2,
+      "frames": [
+        160,
+        190,
+        220,
+        250,
+        280,
+        310
+      ],
+      "length": 522
+    },
+    {
+      "split": "train",
+      "idx": 3,
+      "color": "pink",
+      "source_episode": 3,
+      "frames": [
+        294,
+        324,
+        354,
+        384,
+        414,
+        444
+      ],
+      "length": 716
+    },
+    {
+      "split": "train",
+      "idx": 4,
+      "color": "pink",
+      "source_episode": 5,
+      "frames": [
+        168,
+        198,
+        228,
+        258,
+        288,
+        318
+      ],
+      "length": 564
+    },
+    {
+      "split": "train",
+      "idx": 5,
+      "color": "pink",
+      "source_episode": 6,
+      "frames": [
+        238,
+        268,
+        298,
+        328,
+        358,
+        388
+      ],
+      "length": 618
+    },
+    {
+      "split": "train",
+      "idx": 6,
+      "color": "pink",
+      "source_episode": 7,
+      "frames": [
+        174,
+        204,
+        234,
+        264,
+        294,
+        324
+      ],
+      "length": 584
+    },
+    {
+      "split": "train",
+      "idx": 7,
+      "color": "pink",
+      "source_episode": 9,
+      "frames": [
+        217,
+        247,
+        277,
+        307,
+        337,
+        367
+      ],
+      "length": 612
+    },
+    {
+      "split": "train",
+      "idx": 8,
+      "color": "pink",
+      "source_episode": 10,
+      "frames": [
+        206,
+        236,
+        266,
+        296,
+        326,
+        356
+      ],
+      "length": 581
+    },
+    {
+      "split": "train",
+      "idx": 9,
+      "color": "pink",
+      "source_episode": 11,
+      "frames": [
+        167,
+        197,
+        227,
+        257,
+        287,
+        317
+      ],
+      "length": 551
+    },
+    {
+      "split": "train",
+      "idx": 10,
+      "color": "pink",
+      "source_episode": 12,
+      "frames": [
+        159,
+        189,
+        219,
+        249,
+        279,
+        309
+      ],
+      "length": 512
+    },
+    {
+      "split": "train",
+      "idx": 11,
+      "color": "pink",
+      "source_episode": 13,
+      "frames": [
+        208,
+        238,
+        268,
+        298,
+        328,
+        358
+      ],
+      "length": 632
+    },
+    {
+      "split": "train",
+      "idx": 12,
+      "color": "pink",
+      "source_episode": 14,
+      "frames": [
+        195,
+        225,
+        255,
+        285,
+        315,
+        345
+      ],
+      "length": 571
+    },
+    {
+      "split": "train",
+      "idx": 13,
+      "color": "pink",
+      "source_episode": 15,
+      "frames": [
+        135,
+        165,
+        195,
+        225,
+        255,
+        285
+      ],
+      "length": 520
+    },
+    {
+      "split": "train",
+      "idx": 14,
+      "color": "pink",
+      "source_episode": 16,
+      "frames": [
+        140,
+        170,
+        200,
+        230,
+        260,
+        290
+      ],
+      "length": 514
+    },
+    {
+      "split": "train",
+      "idx": 15,
+      "color": "pink",
+      "source_episode": 17,
+      "frames": [
+        157,
+        187,
+        217,
+        247,
+        277,
+        307
+      ],
+      "length": 539
+    },
+    {
+      "split": "train",
+      "idx": 16,
+      "color": "pink",
+      "source_episode": 19,
+      "frames": [
+        171,
+        201,
+        231,
+        261,
+        291,
+        321
+      ],
+      "length": 519
+    },
+    {
+      "split": "train",
+      "idx": 17,
+      "color": "pink",
+      "source_episode": 20,
+      "frames": [
+        170,
+        200,
+        230,
+        260,
+        290,
+        320
+      ],
+      "length": 561
+    },
+    {
+      "split": "train",
+      "idx": 18,
+      "color": "pink",
+      "source_episode": 21,
+      "frames": [
+        162,
+        192,
+        222,
+        252,
+        282,
+        312
+      ],
+      "length": 564
+    },
+    {
+      "split": "train",
+      "idx": 19,
+      "color": "pink",
+      "source_episode": 22,
+      "frames": [
+        206,
+        236,
+        266,
+        296,
+        326,
+        356
+      ],
+      "length": 626
+    },
+    {
+      "split": "train",
+      "idx": 20,
+      "color": "pink",
+      "source_episode": 23,
+      "frames": [
+        166,
+        196,
+        226,
+        256,
+        286,
+        316
+      ],
+      "length": 535
+    },
+    {
+      "split": "train",
+      "idx": 21,
+      "color": "pink",
+      "source_episode": 26,
+      "frames": [
+        159,
+        189,
+        219,
+        249,
+        279,
+        309
+      ],
+      "length": 526
+    },
+    {
+      "split": "train",
+      "idx": 22,
+      "color": "pink",
+      "source_episode": 27,
+      "frames": [
+        165,
+        195,
+        225,
+        255,
+        285,
+        315
+      ],
+      "length": 535
+    },
+    {
+      "split": "train",
+      "idx": 23,
+      "color": "pink",
+      "source_episode": 29,
+      "frames": [
+        178,
+        208,
+        238,
+        268,
+        298,
+        328
+      ],
+      "length": 561
+    },
+    {
+      "split": "train",
+      "idx": 24,
+      "color": "gray",
+      "source_episode": 0,
+      "frames": [
+        117,
+        147,
+        177,
+        207,
+        237,
+        267
+      ],
+      "length": 459
+    },
+    {
+      "split": "train",
+      "idx": 25,
+      "color": "gray",
+      "source_episode": 1,
+      "frames": [
+        168,
+        198,
+        228,
+        258,
+        288,
+        318
+      ],
+      "length": 478
+    },
+    {
+      "split": "train",
+      "idx": 26,
+      "color": "gray",
+      "source_episode": 2,
+      "frames": [
+        186,
+        216,
+        246,
+        276,
+        306,
+        336
+      ],
+      "length": 543
+    },
+    {
+      "split": "train",
+      "idx": 27,
+      "color": "gray",
+      "source_episode": 3,
+      "frames": [
+        120,
+        150,
+        180,
+        210,
+        240,
+        270
+      ],
+      "length": 511
+    },
+    {
+      "split": "train",
+      "idx": 28,
+      "color": "gray",
+      "source_episode": 5,
+      "frames": [
+        146,
+        176,
+        206,
+        236,
+        266,
+        296
+      ],
+      "length": 506
+    },
+    {
+      "split": "train",
+      "idx": 29,
+      "color": "gray",
+      "source_episode": 6,
+      "frames": [
+        210,
+        240,
+        270,
+        300,
+        330,
+        360
+      ],
+      "length": 596
+    },
+    {
+      "split": "train",
+      "idx": 30,
+      "color": "gray",
+      "source_episode": 7,
+      "frames": [
+        160,
+        190,
+        220,
+        250,
+        280,
+        310
+      ],
+      "length": 492
+    },
+    {
+      "split": "train",
+      "idx": 31,
+      "color": "gray",
+      "source_episode": 9,
+      "frames": [
+        194,
+        224,
+        254,
+        284,
+        314,
+        344
+      ],
+      "length": 572
+    },
+    {
+      "split": "train",
+      "idx": 32,
+      "color": "gray",
+      "source_episode": 10,
+      "frames": [
+        126,
+        156,
+        186,
+        216,
+        246,
+        276
+      ],
+      "length": 458
+    },
+    {
+      "split": "train",
+      "idx": 33,
+      "color": "gray",
+      "source_episode": 12,
+      "frames": [
+        176,
+        206,
+        236,
+        266,
+        296,
+        326
+      ],
+      "length": 498
+    },
+    {
+      "split": "train",
+      "idx": 34,
+      "color": "gray",
+      "source_episode": 13,
+      "frames": [
+        148,
+        178,
+        208,
+        238,
+        268,
+        298
+      ],
+      "length": 516
+    },
+    {
+      "split": "train",
+      "idx": 35,
+      "color": "gray",
+      "source_episode": 15,
+      "frames": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "length": 532
+    },
+    {
+      "split": "train",
+      "idx": 36,
+      "color": "gray",
+      "source_episode": 16,
+      "frames": [
+        129,
+        159,
+        189,
+        219,
+        249,
+        279
+      ],
+      "length": 472
+    },
+    {
+      "split": "train",
+      "idx": 37,
+      "color": "gray",
+      "source_episode": 17,
+      "frames": [
+        176,
+        206,
+        236,
+        266,
+        296,
+        326
+      ],
+      "length": 532
+    },
+    {
+      "split": "train",
+      "idx": 38,
+      "color": "gray",
+      "source_episode": 19,
+      "frames": [
+        153,
+        183,
+        213,
+        243,
+        273,
+        303
+      ],
+      "length": 485
+    },
+    {
+      "split": "train",
+      "idx": 39,
+      "color": "gray",
+      "source_episode": 20,
+      "frames": [
+        130,
+        160,
+        190,
+        220,
+        250,
+        280
+      ],
+      "length": 435
+    },
+    {
+      "split": "train",
+      "idx": 40,
+      "color": "gray",
+      "source_episode": 21,
+      "frames": [
+        135,
+        165,
+        195,
+        225,
+        255,
+        285
+      ],
+      "length": 472
+    },
+    {
+      "split": "train",
+      "idx": 41,
+      "color": "gray",
+      "source_episode": 22,
+      "frames": [
+        152,
+        182,
+        212,
+        242,
+        272,
+        302
+      ],
+      "length": 480
+    },
+    {
+      "split": "train",
+      "idx": 42,
+      "color": "gray",
+      "source_episode": 23,
+      "frames": [
+        128,
+        158,
+        188,
+        218,
+        248,
+        278
+      ],
+      "length": 474
+    },
+    {
+      "split": "train",
+      "idx": 43,
+      "color": "gray",
+      "source_episode": 25,
+      "frames": [
+        145,
+        175,
+        205,
+        235,
+        265,
+        295
+      ],
+      "length": 470
+    },
+    {
+      "split": "train",
+      "idx": 44,
+      "color": "gray",
+      "source_episode": 26,
+      "frames": [
+        149,
+        179,
+        209,
+        239,
+        269,
+        299
+      ],
+      "length": 508
+    },
+    {
+      "split": "train",
+      "idx": 45,
+      "color": "gray",
+      "source_episode": 27,
+      "frames": [
+        135,
+        165,
+        195,
+        225,
+        255,
+        285
+      ],
+      "length": 478
+    },
+    {
+      "split": "train",
+      "idx": 46,
+      "color": "gray",
+      "source_episode": 28,
+      "frames": [
+        126,
+        156,
+        186,
+        216,
+        246,
+        276
+      ],
+      "length": 474
+    },
+    {
+      "split": "train",
+      "idx": 47,
+      "color": "gray",
+      "source_episode": 29,
+      "frames": [
+        127,
+        157,
+        187,
+        217,
+        247,
+        277
+      ],
+      "length": 479
+    },
+    {
+      "split": "train",
+      "idx": 48,
+      "color": "yellow",
+      "source_episode": 3,
+      "frames": [
+        132,
+        162,
+        192,
+        222,
+        252,
+        282
+      ],
+      "length": 502
+    },
+    {
+      "split": "train",
+      "idx": 49,
+      "color": "yellow",
+      "source_episode": 4,
+      "frames": [
+        123,
+        153,
+        183,
+        213,
+        243,
+        273
+      ],
+      "length": 481
+    },
+    {
+      "split": "train",
+      "idx": 50,
+      "color": "yellow",
+      "source_episode": 6,
+      "frames": [
+        134,
+        164,
+        194,
+        224,
+        254,
+        284
+      ],
+      "length": 436
+    },
+    {
+      "split": "train",
+      "idx": 51,
+      "color": "yellow",
+      "source_episode": 8,
+      "frames": [
+        143,
+        173,
+        203,
+        233,
+        263,
+        293
+      ],
+      "length": 448
+    },
+    {
+      "split": "train",
+      "idx": 52,
+      "color": "yellow",
+      "source_episode": 10,
+      "frames": [
+        100,
+        130,
+        160,
+        190,
+        220,
+        250
+      ],
+      "length": 443
+    },
+    {
+      "split": "train",
+      "idx": 53,
+      "color": "yellow",
+      "source_episode": 11,
+      "frames": [
+        135,
+        165,
+        195,
+        225,
+        255,
+        285
+      ],
+      "length": 487
+    },
+    {
+      "split": "train",
+      "idx": 54,
+      "color": "yellow",
+      "source_episode": 12,
+      "frames": [
+        149,
+        179,
+        209,
+        239,
+        269,
+        299
+      ],
+      "length": 499
+    },
+    {
+      "split": "train",
+      "idx": 55,
+      "color": "yellow",
+      "source_episode": 13,
+      "frames": [
+        125,
+        155,
+        185,
+        215,
+        245,
+        275
+      ],
+      "length": 482
+    },
+    {
+      "split": "train",
+      "idx": 56,
+      "color": "yellow",
+      "source_episode": 14,
+      "frames": [
+        148,
+        178,
+        208,
+        238,
+        268,
+        298
+      ],
+      "length": 495
+    },
+    {
+      "split": "train",
+      "idx": 57,
+      "color": "yellow",
+      "source_episode": 15,
+      "frames": [
+        174,
+        204,
+        234,
+        264,
+        294,
+        324
+      ],
+      "length": 484
+    },
+    {
+      "split": "train",
+      "idx": 58,
+      "color": "yellow",
+      "source_episode": 16,
+      "frames": [
+        192,
+        222,
+        252,
+        282,
+        312,
+        342
+      ],
+      "length": 501
+    },
+    {
+      "split": "train",
+      "idx": 59,
+      "color": "yellow",
+      "source_episode": 17,
+      "frames": [
+        184,
+        214,
+        244,
+        274,
+        304,
+        334
+      ],
+      "length": 481
+    },
+    {
+      "split": "train",
+      "idx": 60,
+      "color": "yellow",
+      "source_episode": 18,
+      "frames": [
+        171,
+        201,
+        231,
+        261,
+        291,
+        321
+      ],
+      "length": 481
+    },
+    {
+      "split": "train",
+      "idx": 61,
+      "color": "yellow",
+      "source_episode": 19,
+      "frames": [
+        189,
+        219,
+        249,
+        279,
+        309,
+        339
+      ],
+      "length": 481
+    },
+    {
+      "split": "train",
+      "idx": 62,
+      "color": "yellow",
+      "source_episode": 20,
+      "frames": [
+        140,
+        170,
+        200,
+        230,
+        260,
+        290
+      ],
+      "length": 432
+    },
+    {
+      "split": "train",
+      "idx": 63,
+      "color": "yellow",
+      "source_episode": 21,
+      "frames": [
+        136,
+        166,
+        196,
+        226,
+        256,
+        286
+      ],
+      "length": 436
+    },
+    {
+      "split": "train",
+      "idx": 64,
+      "color": "yellow",
+      "source_episode": 22,
+      "frames": [
+        120,
+        150,
+        180,
+        210,
+        240,
+        270
+      ],
+      "length": 442
+    },
+    {
+      "split": "train",
+      "idx": 65,
+      "color": "yellow",
+      "source_episode": 23,
+      "frames": [
+        120,
+        150,
+        180,
+        210,
+        240,
+        270
+      ],
+      "length": 442
+    },
+    {
+      "split": "train",
+      "idx": 66,
+      "color": "yellow",
+      "source_episode": 24,
+      "frames": [
+        121,
+        151,
+        181,
+        211,
+        241,
+        271
+      ],
+      "length": 472
+    },
+    {
+      "split": "train",
+      "idx": 67,
+      "color": "yellow",
+      "source_episode": 25,
+      "frames": [
+        110,
+        140,
+        170,
+        200,
+        230,
+        260
+      ],
+      "length": 493
+    },
+    {
+      "split": "train",
+      "idx": 68,
+      "color": "yellow",
+      "source_episode": 27,
+      "frames": [
+        114,
+        144,
+        174,
+        204,
+        234,
+        264
+      ],
+      "length": 448
+    },
+    {
+      "split": "train",
+      "idx": 69,
+      "color": "yellow",
+      "source_episode": 28,
+      "frames": [
+        116,
+        146,
+        176,
+        206,
+        236,
+        266
+      ],
+      "length": 391
+    },
+    {
+      "split": "train",
+      "idx": 70,
+      "color": "yellow",
+      "source_episode": 29,
+      "frames": [
+        139,
+        169,
+        199,
+        229,
+        259,
+        289
+      ],
+      "length": 472
+    },
+    {
+      "split": "train",
+      "idx": 71,
+      "color": "green",
+      "source_episode": 0,
+      "frames": [
+        226,
+        256,
+        286,
+        316,
+        346,
+        376
+      ],
+      "length": 535
+    },
+    {
+      "split": "train",
+      "idx": 72,
+      "color": "green",
+      "source_episode": 1,
+      "frames": [
+        144,
+        174,
+        204,
+        234,
+        264,
+        294
+      ],
+      "length": 446
+    },
+    {
+      "split": "train",
+      "idx": 73,
+      "color": "green",
+      "source_episode": 2,
+      "frames": [
+        138,
+        168,
+        198,
+        228,
+        258,
+        288
+      ],
+      "length": 423
+    },
+    {
+      "split": "train",
+      "idx": 74,
+      "color": "green",
+      "source_episode": 3,
+      "frames": [
+        192,
+        222,
+        252,
+        282,
+        312,
+        342
+      ],
+      "length": 493
+    },
+    {
+      "split": "train",
+      "idx": 75,
+      "color": "green",
+      "source_episode": 4,
+      "frames": [
+        169,
+        199,
+        229,
+        259,
+        289,
+        319
+      ],
+      "length": 486
+    },
+    {
+      "split": "train",
+      "idx": 76,
+      "color": "green",
+      "source_episode": 5,
+      "frames": [
+        188,
+        218,
+        248,
+        278,
+        308,
+        338
+      ],
+      "length": 498
+    },
+    {
+      "split": "train",
+      "idx": 77,
+      "color": "green",
+      "source_episode": 6,
+      "frames": [
+        143,
+        173,
+        203,
+        233,
+        263,
+        293
+      ],
+      "length": 505
+    },
+    {
+      "split": "train",
+      "idx": 78,
+      "color": "green",
+      "source_episode": 7,
+      "frames": [
+        166,
+        196,
+        226,
+        256,
+        286,
+        316
+      ],
+      "length": 489
+    },
+    {
+      "split": "train",
+      "idx": 79,
+      "color": "green",
+      "source_episode": 8,
+      "frames": [
+        134,
+        164,
+        194,
+        224,
+        254,
+        284
+      ],
+      "length": 462
+    },
+    {
+      "split": "train",
+      "idx": 80,
+      "color": "green",
+      "source_episode": 10,
+      "frames": [
+        128,
+        158,
+        188,
+        218,
+        248,
+        278
+      ],
+      "length": 428
+    },
+    {
+      "split": "train",
+      "idx": 81,
+      "color": "green",
+      "source_episode": 11,
+      "frames": [
+        116,
+        146,
+        176,
+        206,
+        236,
+        266
+      ],
+      "length": 397
+    },
+    {
+      "split": "train",
+      "idx": 82,
+      "color": "green",
+      "source_episode": 12,
+      "frames": [
+        137,
+        167,
+        197,
+        227,
+        257,
+        287
+      ],
+      "length": 439
+    },
+    {
+      "split": "train",
+      "idx": 83,
+      "color": "green",
+      "source_episode": 14,
+      "frames": [
+        104,
+        134,
+        164,
+        194,
+        224,
+        254
+      ],
+      "length": 394
+    },
+    {
+      "split": "train",
+      "idx": 84,
+      "color": "green",
+      "source_episode": 16,
+      "frames": [
+        123,
+        153,
+        183,
+        213,
+        243,
+        273
+      ],
+      "length": 410
+    },
+    {
+      "split": "train",
+      "idx": 85,
+      "color": "green",
+      "source_episode": 17,
+      "frames": [
+        121,
+        151,
+        181,
+        211,
+        241,
+        271
+      ],
+      "length": 413
+    },
+    {
+      "split": "train",
+      "idx": 86,
+      "color": "green",
+      "source_episode": 18,
+      "frames": [
+        130,
+        160,
+        190,
+        220,
+        250,
+        280
+      ],
+      "length": 442
+    },
+    {
+      "split": "train",
+      "idx": 87,
+      "color": "green",
+      "source_episode": 20,
+      "frames": [
+        125,
+        155,
+        185,
+        215,
+        245,
+        275
+      ],
+      "length": 451
+    },
+    {
+      "split": "train",
+      "idx": 88,
+      "color": "green",
+      "source_episode": 23,
+      "frames": [
+        113,
+        143,
+        173,
+        203,
+        233,
+        263
+      ],
+      "length": 385
+    },
+    {
+      "split": "train",
+      "idx": 89,
+      "color": "green",
+      "source_episode": 24,
+      "frames": [
+        101,
+        131,
+        161,
+        191,
+        221,
+        251
+      ],
+      "length": 440
+    },
+    {
+      "split": "train",
+      "idx": 90,
+      "color": "green",
+      "source_episode": 25,
+      "frames": [
+        111,
+        141,
+        171,
+        201,
+        231,
+        261
+      ],
+      "length": 394
+    },
+    {
+      "split": "train",
+      "idx": 91,
+      "color": "green",
+      "source_episode": 26,
+      "frames": [
+        136,
+        166,
+        196,
+        226,
+        256,
+        286
+      ],
+      "length": 410
+    },
+    {
+      "split": "train",
+      "idx": 92,
+      "color": "green",
+      "source_episode": 27,
+      "frames": [
+        122,
+        152,
+        182,
+        212,
+        242,
+        272
+      ],
+      "length": 439
+    },
+    {
+      "split": "train",
+      "idx": 93,
+      "color": "green",
+      "source_episode": 28,
+      "frames": [
+        175,
+        205,
+        235,
+        265,
+        295,
+        325
+      ],
+      "length": 445
+    },
+    {
+      "split": "train",
+      "idx": 94,
+      "color": "green",
+      "source_episode": 29,
+      "frames": [
+        186,
+        216,
+        246,
+        276,
+        306,
+        336
+      ],
+      "length": 545
+    },
+    {
+      "split": "val",
+      "idx": 0,
+      "color": "pink",
+      "source_episode": 4,
+      "frames": [
+        261,
+        291,
+        321,
+        351,
+        381,
+        411
+      ],
+      "length": 622
+    },
+    {
+      "split": "val",
+      "idx": 1,
+      "color": "pink",
+      "source_episode": 8,
+      "frames": [
+        240,
+        270,
+        300,
+        330,
+        360,
+        390
+      ],
+      "length": 610
+    },
+    {
+      "split": "val",
+      "idx": 2,
+      "color": "pink",
+      "source_episode": 18,
+      "frames": [
+        177,
+        207,
+        237,
+        267,
+        297,
+        327
+      ],
+      "length": 549
+    },
+    {
+      "split": "val",
+      "idx": 3,
+      "color": "pink",
+      "source_episode": 24,
+      "frames": [
+        154,
+        184,
+        214,
+        244,
+        274,
+        304
+      ],
+      "length": 582
+    },
+    {
+      "split": "val",
+      "idx": 4,
+      "color": "pink",
+      "source_episode": 25,
+      "frames": [
+        152,
+        182,
+        212,
+        242,
+        272,
+        302
+      ],
+      "length": 632
+    },
+    {
+      "split": "val",
+      "idx": 5,
+      "color": "pink",
+      "source_episode": 28,
+      "frames": [
+        178,
+        208,
+        238,
+        268,
+        298,
+        328
+      ],
+      "length": 590
+    },
+    {
+      "split": "val",
+      "idx": 6,
+      "color": "gray",
+      "source_episode": 4,
+      "frames": [
+        128,
+        158,
+        188,
+        218,
+        248,
+        278
+      ],
+      "length": 482
+    },
+    {
+      "split": "val",
+      "idx": 7,
+      "color": "gray",
+      "source_episode": 8,
+      "frames": [
+        173,
+        203,
+        233,
+        263,
+        293,
+        323
+      ],
+      "length": 538
+    },
+    {
+      "split": "val",
+      "idx": 8,
+      "color": "gray",
+      "source_episode": 11,
+      "frames": [
+        145,
+        175,
+        205,
+        235,
+        265,
+        295
+      ],
+      "length": 508
+    },
+    {
+      "split": "val",
+      "idx": 9,
+      "color": "gray",
+      "source_episode": 14,
+      "frames": [
+        165,
+        195,
+        225,
+        255,
+        285,
+        315
+      ],
+      "length": 537
+    },
+    {
+      "split": "val",
+      "idx": 10,
+      "color": "gray",
+      "source_episode": 18,
+      "frames": [
+        121,
+        151,
+        181,
+        211,
+        241,
+        271
+      ],
+      "length": 461
+    },
+    {
+      "split": "val",
+      "idx": 11,
+      "color": "gray",
+      "source_episode": 24,
+      "frames": [
+        154,
+        184,
+        214,
+        244,
+        274,
+        304
+      ],
+      "length": 520
+    },
+    {
+      "split": "val",
+      "idx": 12,
+      "color": "yellow",
+      "source_episode": 0,
+      "frames": [
+        124,
+        154,
+        184,
+        214,
+        244,
+        274
+      ],
+      "length": 454
+    },
+    {
+      "split": "val",
+      "idx": 13,
+      "color": "yellow",
+      "source_episode": 2,
+      "frames": [
+        137,
+        167,
+        197,
+        227,
+        257,
+        287
+      ],
+      "length": 476
+    },
+    {
+      "split": "val",
+      "idx": 14,
+      "color": "yellow",
+      "source_episode": 5,
+      "frames": [
+        98,
+        128,
+        158,
+        188,
+        218,
+        248
+      ],
+      "length": 456
+    },
+    {
+      "split": "val",
+      "idx": 15,
+      "color": "yellow",
+      "source_episode": 7,
+      "frames": [
+        119,
+        149,
+        179,
+        209,
+        239,
+        269
+      ],
+      "length": 425
+    },
+    {
+      "split": "val",
+      "idx": 16,
+      "color": "yellow",
+      "source_episode": 9,
+      "frames": [
+        123,
+        153,
+        183,
+        213,
+        243,
+        273
+      ],
+      "length": 382
+    },
+    {
+      "split": "val",
+      "idx": 17,
+      "color": "yellow",
+      "source_episode": 26,
+      "frames": [
+        112,
+        142,
+        172,
+        202,
+        232,
+        262
+      ],
+      "length": 455
+    },
+    {
+      "split": "val",
+      "idx": 18,
+      "color": "green",
+      "source_episode": 9,
+      "frames": [
+        139,
+        169,
+        199,
+        229,
+        259,
+        289
+      ],
+      "length": 412
+    },
+    {
+      "split": "val",
+      "idx": 19,
+      "color": "green",
+      "source_episode": 13,
+      "frames": [
+        100,
+        130,
+        160,
+        190,
+        220,
+        250
+      ],
+      "length": 411
+    },
+    {
+      "split": "val",
+      "idx": 20,
+      "color": "green",
+      "source_episode": 15,
+      "frames": [
+        107,
+        137,
+        167,
+        197,
+        227,
+        257
+      ],
+      "length": 400
+    },
+    {
+      "split": "val",
+      "idx": 21,
+      "color": "green",
+      "source_episode": 19,
+      "frames": [
+        124,
+        154,
+        184,
+        214,
+        244,
+        274
+      ],
+      "length": 416
+    },
+    {
+      "split": "val",
+      "idx": 22,
+      "color": "green",
+      "source_episode": 21,
+      "frames": [
+        134,
+        164,
+        194,
+        224,
+        254,
+        284
+      ],
+      "length": 414
+    },
+    {
+      "split": "val",
+      "idx": 23,
+      "color": "green",
+      "source_episode": 22,
+      "frames": [
+        106,
+        136,
+        166,
+        196,
+        226,
+        256
+      ],
+      "length": 408
+    }
+  ]
+}

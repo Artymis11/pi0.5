@@ -1,0 +1,3 @@
+reports/four_objects_20261203/norm_stats.json -text
+reports/four_objects_20261203/checkpoint_10000_norm_stats.json -text
+*.sh text eol=lf

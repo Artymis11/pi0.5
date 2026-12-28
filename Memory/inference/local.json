@@ -1,0 +1,13 @@
+{
+  "train_rows": 2760,
+  "val_rows": 720,
+  "val_token_matches": 720,
+  "fit_sec": 0.12407419999362901,
+  "independent_intents": 4,
+  "train_episodes": 95,
+  "val_episodes": 24,
+  "scenes": 25,
+  "mapping_sha": "6b5a69b42073c89da453a79e1d328fbc55bf16ae64597b3a31a7223d8c0bb12d",
+  "test": "token coordinates only; no GPU or robot",
+  "rank": 3
+}

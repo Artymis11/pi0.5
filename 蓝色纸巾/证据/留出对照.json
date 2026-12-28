@@ -1,0 +1,174 @@
+{
+  "action_names": [
+    "shoulder_pan.pos",
+    "shoulder_lift.pos",
+    "elbow_flex.pos",
+    "wrist_flex.pos",
+    "wrist_yaw.pos",
+    "wrist_roll.pos",
+    "gripper.pos"
+  ],
+  "valid_suffix_steps": 752,
+  "validation_flow_windows": 25,
+  "rtc_windows": 20,
+  "candidates": [
+    {
+      "optimizer_updates": 50,
+      "validation_flow_loss": 0.014925698768347501,
+      "conditioned_suffix_mae": [
+        4.435914397127178,
+        28.269778813619805,
+        21.22184225462391,
+        10.060200949346001,
+        4.278307322379274,
+        3.4868752837736783,
+        9.648065232563765
+      ],
+      "conditioned_j1_reversal": {
+        "windows": 20,
+        "excess_p95": 0.10894294430637502
+      },
+      "conditioned_j7_closure": {
+        "windows": 10,
+        "misses": 5,
+        "signed_delay_p50_ms": -1000.0000000000001,
+        "absolute_delay_p90_ms": 1106.6666666666667
+      }
+    },
+    {
+      "optimizer_updates": 150,
+      "validation_flow_loss": 0.005818486008793116,
+      "conditioned_suffix_mae": [
+        2.15837246199852,
+        12.082921685979137,
+        11.982279568310775,
+        4.5563901912341365,
+        3.2505496514298833,
+        2.8977714035885977,
+        7.875135716331684
+      ],
+      "conditioned_j1_reversal": {
+        "windows": 20,
+        "excess_p95": 0.0754038028445531
+      },
+      "conditioned_j7_closure": {
+        "windows": 10,
+        "misses": 4,
+        "signed_delay_p50_ms": -600.0,
+        "absolute_delay_p90_ms": 850.0000000000001
+      }
+    },
+    {
+      "optimizer_updates": 500,
+      "validation_flow_loss": 0.004283727769507095,
+      "conditioned_suffix_mae": [
+        2.2193890298182883,
+        7.552473543992468,
+        6.292912801735544,
+        2.9257776945907112,
+        2.772764291663189,
+        2.488035607144735,
+        6.742867005569429
+      ],
+      "conditioned_j1_reversal": {
+        "windows": 20,
+        "excess_p95": 0.047160141542893524
+      },
+      "conditioned_j7_closure": {
+        "windows": 10,
+        "misses": 3,
+        "signed_delay_p50_ms": -433.33333333333337,
+        "absolute_delay_p90_ms": 906.6666666666669
+      }
+    },
+    {
+      "optimizer_updates": 1200,
+      "validation_flow_loss": 0.005047365656355396,
+      "conditioned_suffix_mae": [
+        1.9723912107049357,
+        5.784205371218308,
+        5.19224280174045,
+        2.21149264776336,
+        2.239142969546318,
+        2.1678596341564624,
+        5.792220671040494
+      ],
+      "conditioned_j1_reversal": {
+        "windows": 20,
+        "excess_p95": 0.019278696755726493
+      },
+      "conditioned_j7_closure": {
+        "windows": 10,
+        "misses": 4,
+        "signed_delay_p50_ms": -250.00000000000003,
+        "absolute_delay_p90_ms": 700.0
+      }
+    },
+    {
+      "optimizer_updates": 2300,
+      "validation_flow_loss": 0.007625189596437849,
+      "conditioned_suffix_mae": [
+        1.644962168954426,
+        4.3843109336738015,
+        4.4843923136533705,
+        2.1424801056043297,
+        1.9583208763082787,
+        1.823958827862196,
+        5.584194095215016
+      ],
+      "conditioned_j1_reversal": {
+        "windows": 20,
+        "excess_p95": 0.012804722013944503
+      },
+      "conditioned_j7_closure": {
+        "windows": 10,
+        "misses": 3,
+        "signed_delay_p50_ms": -233.33333333333334,
+        "absolute_delay_p90_ms": 653.3333333333334
+      }
+    },
+    {
+      "optimizer_updates": 3506,
+      "validation_flow_loss": 0.0098191356821917,
+      "conditioned_suffix_mae": [
+        1.5354058440851464,
+        3.5585468982623087,
+        3.524569678224791,
+        2.2341999471477854,
+        1.8797242171690565,
+        1.8048527164914818,
+        5.379439409236781
+      ],
+      "conditioned_j1_reversal": {
+        "windows": 20,
+        "excess_p95": 0.032323697240432034
+      },
+      "conditioned_j7_closure": {
+        "windows": 10,
+        "misses": 3,
+        "signed_delay_p50_ms": -266.6666666666667,
+        "absolute_delay_p90_ms": 646.6666666666669
+      }
+    }
+  ],
+  "selection": {
+    "status": "offline_candidate_selected",
+    "optimizer_updates": 2300,
+    "ranked_optimizer_updates": [
+      2300,
+      3506,
+      500,
+      1200,
+      150,
+      50
+    ],
+    "priority": [
+      "fewer J7 missed closures",
+      "smaller J1 reversal excess P95",
+      "smaller J7 absolute close timing error P90",
+      "smaller six-axis action MAE",
+      "smaller held-out flow loss",
+      "earlier checkpoint"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "groups": [
+    {
+      "sequence": [
+        "gray",
+        "pink",
+        "yellow",
+        "green"
+      ],
+      "distinct": 4,
+      "summary_correct": 4,
+      "final": 15,
+      "sent_next": 15
+    },
+    {
+      "sequence": [
+        "yellow",
+        "pink",
+        "green",
+        "gray"
+      ],
+      "distinct": 4,
+      "summary_correct": 4,
+      "final": 15,
+      "sent_next": 15
+    },
+    {
+      "sequence": [
+        "pink",
+        "yellow",
+        "gray",
+        "green"
+      ],
+      "distinct": 4,
+      "summary_correct": 4,
+      "final": 15,
+      "sent_next": 15
+    },
+    {
+      "sequence": [
+        "pink",
+        "gray",
+        "green",
+        "yellow"
+      ],
+      "distinct": 4,
+      "summary_correct": 4,
+      "final": 15,
+      "sent_next": 15
+    },
+    {
+      "sequence": [
+        "pink",
+        "gray",
+        "yellow",
+        "green"
+      ],
+      "distinct": 4,
+      "summary_correct": 4,
+      "final": 15,
+      "sent_next": 15
+    },
+    {
+      "sequence": [
+        "yellow",
+        "gray",
+        "green",
+        "pink"
+      ],
+      "distinct": 4,
+      "summary_correct": 4,
+      "final": 15,
+      "sent_next": null
+    }
+  ],
+  "n_real_clips": 24,
+  "transitions": 24,
+  "consecutive_repeats": 0,
+  "n_complete": 6,
+  "changed": []
+}

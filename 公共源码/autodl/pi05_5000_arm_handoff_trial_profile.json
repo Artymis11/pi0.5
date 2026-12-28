@@ -1,0 +1,26 @@
+{
+  "schema": "act-inference-trials-v1",
+  "enabled": true,
+  "operator_controlled": true,
+  "require_continue_after_return": true,
+  "manual_advance": true,
+  "max_trials": null,
+  "trial_seconds": null,
+  "rest_seconds": 0,
+  "tolerance_deg": 2.0,
+  "return_timeout_seconds": 45.0,
+  "return_speed_deg_s": 25.0,
+  "zero_state_path": "../../ACT/autodl/runs/act4_224_scratch_20261109/inference_20261110/zero_state.json",
+  "capture_request_path": "../../ACT/autodl/runs/act4_224_scratch_20261109/inference_low8000_fused/zero_state_capture_request.json",
+  "require_cloud_episode_guard": true,
+  "operator_saved_pose": true,
+  "park_gripper_after_return": true,
+  "session_start_reference": true,
+  "action_processing": {
+    "action_output_hz": 60,
+    "arm_transition_rate_deg_s": 165,
+    "native_gripper_speed_deg_s": 30,
+    "temporal_ensemble_coeff": null,
+    "arm_handoff_time_constant_s": 0.035
+  }
+}

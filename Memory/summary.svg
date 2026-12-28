@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="426" viewBox="0 0 1140 426" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1140" height="426" rx="18" fill="#10191f"/>
+<rect x="41" y="33" width="6" height="34" rx="3" fill="#5de5c3"/>
+<text x="66" y="59" font-size="31" fill="#f4f7f9" font-weight="700" text-anchor="start">Memory   /   记忆摘要能写对几次？</text>
+<text x="42" y="101" font-size="21" fill="#a9bbc8" font-weight="400" text-anchor="start">修复微调 640 步  ·  固定 120 个留出上下文  ·  统计四个颜色位全部正确的次数</text>
+<text x="44" y="172" font-size="22" fill="#e4edf4" font-weight="600" text-anchor="start">完整输入</text>
+<rect x="304" y="146" width="610" height="32" rx="6" fill="#263a45"/>
+<rect x="304" y="146" width="599.83" height="32" rx="6" fill="#5de5c3"/>
+<text x="1087" y="172" font-size="25" fill="#5de5c3" font-weight="700" text-anchor="end">118 / 120</text>
+<text x="44" y="254" font-size="22" fill="#e4edf4" font-weight="600" text-anchor="start">重复最后一帧和状态</text>
+<rect x="304" y="228" width="610" height="32" rx="6" fill="#263a45"/>
+<rect x="304" y="228" width="488.0" height="32" rx="6" fill="#89a9fa"/>
+<text x="1087" y="254" font-size="25" fill="#89a9fa" font-weight="700" text-anchor="end">96 / 120</text>
+<text x="44" y="336" font-size="22" fill="#e4edf4" font-weight="600" text-anchor="start">清空文字摘要</text>
+<rect x="304" y="310" width="610" height="32" rx="6" fill="#263a45"/>
+<rect x="304" y="310" width="244.0" height="32" rx="6" fill="#edb975"/>
+<text x="1087" y="336" font-size="25" fill="#edb975" font-weight="700" text-anchor="end">48 / 120</text>
+<text x="44" y="396" font-size="20" fill="#a9bbc8" font-weight="400" text-anchor="start">这是固定历史下的离线摘要准确性。连续实机在第二组出现过上一组的粉键残留。</text>
+</svg>

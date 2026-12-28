@@ -1,0 +1,20 @@
+{
+  "train_window_starts": 97616,
+  "batch_size": 32,
+  "target_epochs": 6,
+  "optimizer_updates": 18303,
+  "episode_counts": {
+    "train": {
+      "Pick up the small white plush toy and place it in the marked area.": 66,
+      "Pick up the blue tissue packet and place it in the marked area.": 41,
+      "Pick up the blue cube and place it in the marked area.": 7,
+      "Pick up the red cube and place it in the marked area.": 10
+    },
+    "val": {
+      "Pick up the small white plush toy and place it in the marked area.": 16,
+      "Pick up the blue tissue packet and place it in the marked area.": 9,
+      "Pick up the blue cube and place it in the marked area.": 2,
+      "Pick up the red cube and place it in the marked area.": 6
+    }
+  }
+}

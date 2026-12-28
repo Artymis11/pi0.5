@@ -1,0 +1,68 @@
+{
+  "trial": "2026-12-05 / 16:56:03 / trial 3",
+  "snapshot": {
+    "orbax_step": 9999,
+    "optimizer_updates": 10000,
+    "inference_items": [
+      "params",
+      "assets"
+    ]
+  },
+  "service": {
+    "checkpoint_run": "pi05_b601rs_20261203_four_objects_fullfsdp_b32",
+    "checkpoint_step": 10000,
+    "checkpoint_sha256": "03c008f756be0843a05686076aae91d2eeb530ead38aeb0f7a0c36f12f680d18",
+    "openpi_revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "rtc_implementation": "trained",
+    "rtc_max_delay": 24,
+    "norm_stats_sha256": "880acfd427af637e51834ce6cd3c61a64fb3c912f59c5fa67a3ead0cd1273a76",
+    "action_horizon": 50,
+    "source_hz": 30,
+    "action_dim": 7,
+    "state_dim": 7,
+    "state_coordinates": "b601rs_native_motor_deg",
+    "action_coordinates": "b601rs_recorded_targets_deg",
+    "image_codec": "png3-lossless"
+  },
+  "prompts": {
+    "plush": "Pick up the small white plush toy and place it in the marked area.",
+    "tissue": "Pick up the blue tissue packet and place it in the marked area.",
+    "blue": "Pick up the blue cube and place it in the marked area.",
+    "red": "Pick up the red cube and place it in the marked area."
+  },
+  "active_prompt": "plush",
+  "observations": 1714,
+  "prediction_chunks": 534,
+  "action_processing": {
+    "action_output_hz": 60.0,
+    "native_gripper_guard_deg_s": 30.0,
+    "arm_transition_rate_deg_s": 165,
+    "temporal_ensemble_coeff": null,
+    "rtc_refill_s": 1.0
+  },
+  "rtc_modes": {
+    "stock_fallback": 1,
+    "trained": 533
+  },
+  "frozen_prefix_lengths": {
+    "7": 1,
+    "9": 25,
+    "10": 434,
+    "11": 71,
+    "12": 1,
+    "18": 1
+  },
+  "accepted_chunks": 534,
+  "performed_target_records": 11362,
+  "camera_frames": {
+    "front": 5743,
+    "gripper": 5778
+  },
+  "native_frame_size_wh": [
+    640,
+    480
+  ],
+  "source_fps": 30,
+  "end_reason": "operator_finish",
+  "recorded_outcome": "unknown"
+}

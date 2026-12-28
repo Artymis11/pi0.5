@@ -1,0 +1,137 @@
+{
+  "task": "蓝色纸巾到指定位置",
+  "prompt": "Pick up the blue tissue packet and place it in the marked area.",
+  "dataset": {
+    "raw": "v3.0",
+    "converted": "v2.1",
+    "fps": 30,
+    "split": {
+      "train": {
+        "episodes": 25,
+        "frames": 18696
+      },
+      "val": {
+        "episodes": 5,
+        "frames": 3808
+      }
+    },
+    "heldout_zero_based": [
+      3,
+      9,
+      15,
+      21,
+      27
+    ],
+    "trim": {
+      "source_episode": 21,
+      "removed_episode_local_frame_range": [
+        0,
+        120
+      ],
+      "split": "val",
+      "first_retained_seconds": 4.0
+    },
+    "phase_log_sha256": "934c5f3c5235b67344f6ff4a90986deaf79ab41624e9ebb929a7c8ef220624dc"
+  },
+  "training": {
+    "base": "pi05_base",
+    "config": "pi05_b601rs_full",
+    "update_type": "full",
+    "global_batch": 32,
+    "fsdp_devices": 2,
+    "optimizer_start_step": 0,
+    "updates": 3506,
+    "warmup_steps": 100,
+    "schedule_steps": 3506,
+    "peak_lr": 5e-05,
+    "decay_lr": 2.5e-06,
+    "schedule": "CosineDecaySchedule",
+    "ema_decay": 0.99,
+    "rtc_prefix_steps_inclusive": [
+      0,
+      24
+    ],
+    "save_interval": 50,
+    "log_interval": 10,
+    "snapshot_updates": [
+      50,
+      150,
+      500,
+      1200,
+      2300,
+      3506
+    ],
+    "last_logged_step": 3500,
+    "final_checkpoint_zero_based": 3505
+  },
+  "inference": {
+    "checkpoint_run": "pi05_b601rs_20261129_paperbox30_rtc_b32_phase",
+    "checkpoint_step": 3506,
+    "checkpoint_sha256": "be8536133aa11a8379392365fc9461e2c7309ca486cb6eb67c48c88751087c49",
+    "norm_stats_sha256": "07f0048dd306b20a487e71387da6e619ce162b791f678786d8c8597e68b7e9e7",
+    "openpi_revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "source_hz": 30,
+    "action_horizon": 50,
+    "action_dim": 7,
+    "state_dim": 7,
+    "state_coordinates": "b601rs_native_motor_deg",
+    "action_coordinates": "b601rs_recorded_targets_deg",
+    "rtc_implementation": "trained",
+    "rtc_max_delay": 24,
+    "deployment_transport": "ssh-png",
+    "image_codec": "png3-lossless",
+    "joint_order": [
+      "shoulder_pan",
+      "shoulder_lift",
+      "elbow_flex",
+      "wrist_flex",
+      "wrist_yaw",
+      "wrist_roll",
+      "gripper"
+    ],
+    "target_to_motor_multipliers": [
+      1.0,
+      1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      1.0,
+      6.0
+    ],
+    "image": {
+      "height": 224,
+      "width": 224,
+      "channels": 3,
+      "color_order": "RGB",
+      "dtype": "uint8",
+      "geometry": "aspect_preserving_resize_center_zero_pad",
+      "interpolation": "PIL.Image.Resampling.BILINEAR",
+      "resized_dimension_rounding": "floor",
+      "padding_offset_rounding": "floor",
+      "padding_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    "action_output_hz": 60,
+    "arm_transition_rate_deg_s": 165,
+    "gripper_motor_deg_s": {
+      "close": 45,
+      "open": 30
+    },
+    "temporal_ensemble_coeff": null,
+    "profile_args": [
+      "--paperbox",
+      "--trained-rtc",
+      "--checkpoint-step",
+      "3506",
+      "--gripper-rate-profile",
+      "close45-open30",
+      "--transport",
+      "ssh-png",
+      "--checkpoint-sha256",
+      "be8536133aa11a8379392365fc9461e2c7309ca486cb6eb67c48c88751087c49"
+    ]
+  }
+}

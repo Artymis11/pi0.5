@@ -1,0 +1,416 @@
+[
+  {
+    "file": "ACT/autodl/camera_cache_preview.py",
+    "source": "ACT/autodl/camera_cache_preview.py",
+    "sha256": "2d3e8a4336ff46f0f01989073df3220c0f39c19c140d520f5d50bfc1fe02078b",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/image_preprocessing.py",
+    "source": "ACT/autodl/image_preprocessing.py",
+    "sha256": "b146e96f9d07cf655e4a1188122a3754e71d94d65f4bdb5a4501763ae61ba391",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/inference_feedback_observer.py",
+    "source": "ACT/autodl/inference_feedback_observer.py",
+    "sha256": "0a84f2e66da8aad520ca25ea55d85e2a77963ed2b74912fea50f3291a614ff7e",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/inference_hotkeys.py",
+    "source": "ACT/autodl/inference_hotkeys.py",
+    "sha256": "544d2ad51a19ad66449b213e302f751d8cebc0c38e845236bae1ca4c0bdf8a96",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/inference_outcomes.py",
+    "source": "ACT/autodl/inference_outcomes.py",
+    "sha256": "5cd22b0728213c3710a6d4b721d04b5f2f231d8a6c40c69610220184deb39fb1",
+    "adjusted": true
+  },
+  {
+    "file": "ACT/autodl/inference_safe_return.py",
+    "source": "ACT/autodl/inference_safe_return.py",
+    "sha256": "e5c8b1442735aa1ecf6d5381b65d787921a57f358f58c8e141b73a6d23720b5d",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/inference_trial_video.py",
+    "source": "ACT/autodl/inference_trial_video.py",
+    "sha256": "70c1943a79d259e3f1f45791cfbb51f4c1909491533b50dd073c9b9fa88db91f",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/inference_trials.py",
+    "source": "ACT/autodl/inference_trials.py",
+    "sha256": "227ad9e2de329b7a592a5eeface149b45680fedadf2fa26e980fb941842a6596",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/learned_return_monitor.py",
+    "source": "ACT/autodl/learned_return_monitor.py",
+    "sha256": "96471826bc24055a150bae28d38fd4d677e0b8168ff693eb82ea2f3389821c2f",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/live_native_history.py",
+    "source": "ACT/autodl/live_native_history.py",
+    "sha256": "279898b25156bbf69ed2627f1b42257e46f29aeefea8d0961cf603e4014bb41a",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/motion_history_cache.py",
+    "source": "ACT/autodl/motion_history_cache.py",
+    "sha256": "255cd882d5f8d3e7dbb7c28024fd9a8a57ae23d5be2e65f74b4ec016333ad8ee",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/run_act4_native_sensecraft.py",
+    "source": "ACT/autodl/run_act4_native_sensecraft.py",
+    "sha256": "d47374114394de2f05190251b829078c8e5df40cd1f667083be63fd0b212ad42",
+    "adjusted": true
+  },
+  {
+    "file": "ACT/autodl/runtime_action_smoothing.py",
+    "source": "ACT/autodl/runtime_action_smoothing.py",
+    "sha256": "0e6ea003362fba74c5239b364682fedcb01ad7ec53c9108831730fd60dadded1",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/sensecraft_224_adapter.py",
+    "source": "ACT/autodl/sensecraft_224_adapter.py",
+    "sha256": "fe972600057c7d962dbce698f34b1392a0b6064e5b6ea1abcb6d82dfb3c01467",
+    "adjusted": true
+  },
+  {
+    "file": "ACT/autodl/sensecraft_224_stop.py",
+    "source": "ACT/autodl/sensecraft_224_stop.py",
+    "sha256": "86165bcce739e492b07156172c619e98ad216c11cdc113bacb5dc7090abca725",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/timed_joint_history.py",
+    "source": "ACT/autodl/timed_joint_history.py",
+    "sha256": "207c161917894a9892ff330626f1df18744fe2611ec12e8cae2fdcf24d125683",
+    "adjusted": false
+  },
+  {
+    "file": "ACT/autodl/wrist_preview.py",
+    "source": "ACT/autodl/wrist_preview.py",
+    "sha256": "ab5bc47410fd0341cca1980bba8e26c0d996a87cc3cd79ce5b0872866dcf2c4d",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/b601rs_openpi.py",
+    "source": "pi0.5/autodl/b601rs_openpi.py",
+    "sha256": "f57d1f808c9044ce05e996668ffb2fff2d1479710ccca98f59b3ff348eddff71",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/bootstrap_openpi.sh",
+    "source": "pi0.5/autodl/bootstrap_openpi.sh",
+    "sha256": "a5a4b923b3ecaa1471265a549f5fd08b6bf39aec875c64e98ce416442360e8db",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/compare_training_rtc_checkpoints.py",
+    "source": "pi0.5/autodl/compare_training_rtc_checkpoints.py",
+    "sha256": "f15361f84bf12f6c3860220a1e5f906be9487449a382711f141070ed045a8972",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/openpi_checkpoint_snapshots.py",
+    "source": "pi0.5/autodl/openpi_checkpoint_snapshots.py",
+    "sha256": "0d1287da19e028a000679e6d6daf464ee0703e063d7db012ef9fff28be7871e2",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/openpi_rtc_sampler.py",
+    "source": "pi0.5/autodl/openpi_rtc_sampler.py",
+    "sha256": "fc9f4bad46e22a9846f034472a8002a4ed0c316f3762bf384c19ad2f17c75d84",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/openpi_train_rtc.py",
+    "source": "pi0.5/autodl/openpi_train_rtc.py",
+    "sha256": "f7818c9abbee7bb832b1312c57b58d58f64dce0bb4aa64afaca2896395193fab",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/openpi_train_rtc_gemma.patch",
+    "source": "pi0.5/autodl/openpi_train_rtc_gemma.patch",
+    "sha256": "3384af3eec977a99954a9f7d451d81a866db23ad27f790c2f1163389822a5eca",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/openpi_train_save_exact.patch",
+    "source": "pi0.5/autodl/openpi_train_save_exact.patch",
+    "sha256": "4c05b59dcae68ae14fe7cb03618d2d41b4c8b52a126d80a3e6d22c3346bf2d79",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/pi05_20000_trial_profile.json",
+    "source": "pi0.5/autodl/pi05_20000_trial_profile.json",
+    "sha256": "01cff57f66395819966ed1f88c171a8c34f9cfb5151709299423dc82531f6b3b",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/pi05_5000_arm_handoff_trial_profile.json",
+    "source": "pi0.5/autodl/pi05_5000_arm_handoff_trial_profile.json",
+    "sha256": "79cda19b8705333270fc9c797fb4e55b752af8d68a4afc22b9edbfd6decc3d69",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/replay_openpi_rtc.py",
+    "source": "pi0.5/autodl/replay_openpi_rtc.py",
+    "sha256": "f637d1ac7c832b2376bac26e03ef9a1dcdcf15d6c420f7736ff0f35bcf908124",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/replay_trained_rtc_full.py",
+    "source": "pi0.5/autodl/replay_trained_rtc_full.py",
+    "sha256": "f2fe77039e02fbcb94e403bd96eabc5468192dae98f4bc5200dc0bafa7c75f69",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/score_rtc_full_replay.py",
+    "source": "pi0.5/autodl/score_rtc_full_replay.py",
+    "sha256": "01b94be666c4be29180a73166a3acb4be57235a599969c702388abb662be0f8b",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/serve_openpi_20000.py",
+    "source": "pi0.5/autodl/serve_openpi_20000.py",
+    "sha256": "2a44f9ee17e41cb668605a13f8fb49b8174f924f6b0868b932a24ee2322225b9",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/serve_openpi_rtc_live.py",
+    "source": "pi0.5/autodl/serve_openpi_rtc_live.py",
+    "sha256": "1bf29dc33cd7e22a5876162bafd5278e6dda3fe86051eed22d465b3cf76e9143",
+    "adjusted": false
+  },
+  {
+    "file": "autodl/serve_openpi_trained_rtc_live.py",
+    "source": "pi0.5/autodl/serve_openpi_trained_rtc_live.py",
+    "sha256": "47053a2bbb615af327dd5ae298913c6ba6028f512d53421a8e5c8385bf06be53",
+    "adjusted": true
+  },
+  {
+    "file": "autodl/test_serve_openpi_trained_rtc_live.py",
+    "source": "pi0.5/autodl/test_serve_openpi_trained_rtc_live.py",
+    "sha256": "3219b48d0b4c7470bb608ae60795417d384acd61e95ff043e3502acd98da1824",
+    "adjusted": true
+  },
+  {
+    "file": "autodl/verify_trained_openpi.py",
+    "source": "pi0.5/autodl/verify_trained_openpi.py",
+    "sha256": "4bab92d034ec30ca064a24abe04859e8bd7aa1da4948d34fd282d87e6c573f71",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/audit_b601_dataset.py",
+    "source": "pi0.5/scripts/audit_b601_dataset.py",
+    "sha256": "633d354fb22c93b37c86e86d57a564e47a96386e674e2d3d89cf01b2b064ca2f",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/convert_sensecraft_v3_openpi.py",
+    "source": "pi0.5/scripts/convert_sensecraft_v3_openpi.py",
+    "sha256": "c15cf832c1e25def19ef29445fba45ca556b9c488691cba0451a54c10eaa0ef8",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_countdown_voice.py",
+    "source": "pi0.5/scripts/intervention_countdown_voice.py",
+    "sha256": "2a4f517e764802b78e9c35e2728419dab92b0e0c733fee0b53707e8189b3949e",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_dagger.py",
+    "source": "pi0.5/scripts/intervention_dagger.py",
+    "sha256": "4fbf110f6770a4bf1c9d983263601d4049e8e4c75c099cc1f6888cc2b3554144",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_lerobot_recorder.py",
+    "source": "pi0.5/scripts/intervention_lerobot_recorder.py",
+    "sha256": "82dce9dd77276dd13e0bb6303746565342f78c3f502cff7f84a0c01e602eac39",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_live_feedback.py",
+    "source": "pi0.5/scripts/intervention_live_feedback.py",
+    "sha256": "fa16e3bc59aafb6485311ffddf79650188c336025855c0893c87a68afeadb1a3",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_live_motion.py",
+    "source": "pi0.5/scripts/intervention_live_motion.py",
+    "sha256": "44740ecbf9004f17b868ac0283c850e01def2b50d85443b430884151b6349ce0",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_live_owner.py",
+    "source": "pi0.5/scripts/intervention_live_owner.py",
+    "sha256": "da907221a3ba82d3953112a4015e59876ebad634ac84cb5e1626c3ff4960e494",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_native.py",
+    "source": "pi0.5/scripts/intervention_native.py",
+    "sha256": "6318e8aa3c430229a84b458e5f3bf6854c4996528eacb9eb4daefc21ee5d3c9a",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_native_controls.py",
+    "source": "pi0.5/scripts/intervention_native_controls.py",
+    "sha256": "f548b3deba7622eef2b25492f4003f47a99526d46888ea2e57bcbd2ad789c584",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/intervention_relative.py",
+    "source": "pi0.5/scripts/intervention_relative.py",
+    "sha256": "4227b0ca159008c9e472ce1ee5506d11009538ca6545391b0dcf1231f7264293",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/j7_closure_guard.py",
+    "source": "pi0.5/scripts/j7_closure_guard.py",
+    "sha256": "d83985edb1983c53ec99128881bfbd7a48ed4e9dda9abfdb79965aea31d6b88e",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/j7_directional_rate.py",
+    "source": "pi0.5/scripts/j7_directional_rate.py",
+    "sha256": "3cae772aa397af28ca2b31a26728145755c2cf53ac1e9fa0e6e5c213477a1501",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/merge_openpi_recordings.py",
+    "source": "pi0.5/scripts/merge_openpi_recordings.py",
+    "sha256": "be14a1d432af5b52a2ca433cd89e535423f3fff41a6a603019db686c47842dd7",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/openpi_act_bridge.py",
+    "source": "pi0.5/scripts/openpi_act_bridge.py",
+    "sha256": "739d88f34e4e290eccea4d4c0da7508a50ec68b3d7fbfa389e3039e8de7b090b",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/openpi_fault_hold.py",
+    "source": "pi0.5/scripts/openpi_fault_hold.py",
+    "sha256": "74470ff9a71b615dc66bdff1690ba5284763ac82bdf08cf85b957bc814f9d173",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/openpi_joint_task_sequence.py",
+    "source": "pi0.5/scripts/openpi_joint_task_sequence.py",
+    "sha256": "11bc97265b9f346213bf405bb96f899398740fb4b03c383165c15d28992b57a2",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/openpi_jupyter_png_transport.py",
+    "source": "pi0.5/scripts/openpi_jupyter_png_transport.py",
+    "sha256": "ac21a5fd80a50eac6ad6717f48fef4955d0b89a707ed59db47b7c996ba467e30",
+    "adjusted": true
+  },
+  {
+    "file": "scripts/openpi_live_latency.py",
+    "source": "pi0.5/scripts/openpi_live_latency.py",
+    "sha256": "3766442074c86d53e4c2392264ff29b13b54f2a32c0931bd2d519a1557671723",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/openpi_live_rtc_queue.py",
+    "source": "pi0.5/scripts/openpi_live_rtc_queue.py",
+    "sha256": "1a30d12b7e5900e1878509333872bc42b591895e55691c187c72cb70c1b446e6",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/openpi_png_proxy.py",
+    "source": "pi0.5/scripts/openpi_png_proxy.py",
+    "sha256": "d5ed639f8fdb42c1c4a68e857ec80e89951250d52fe48f450f53af4ac056b50d",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/openpi_ssh_png_transport.py",
+    "source": "pi0.5/scripts/openpi_ssh_png_transport.py",
+    "sha256": "086a7abc19a4f52b6779f3f14f9209559eaf8d6f317613f530cf2b9e0cee0d3e",
+    "adjusted": true
+  },
+  {
+    "file": "scripts/openpi_ssh_wire_trace.py",
+    "source": "pi0.5/scripts/openpi_ssh_wire_trace.py",
+    "sha256": "9f1a878e7e7fe35bbef732567b3e9190b2e6ead1ec88af6c74e1caea8ff3c667",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/openpi_terminal_keys.py",
+    "source": "pi0.5/scripts/openpi_terminal_keys.py",
+    "sha256": "1f73b72f12a2b7deb3230a6f5b3364688f112b1667408730dec4994a96359b3e",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/preview_dual_cameras.py",
+    "source": "pi0.5/scripts/preview_dual_cameras.py",
+    "sha256": "66e88d7a757acd2945215c082e930e148c9caea6e9118b92dcf1d8372140a275",
+    "adjusted": true
+  },
+  {
+    "file": "scripts/run_pi05_native_sensecraft.py",
+    "source": "pi0.5/scripts/run_pi05_native_sensecraft.py",
+    "sha256": "df0d06f1f9e5f5b4099109e0354bd65ca8543e371f131421f65912ea129b5d4b",
+    "adjusted": true
+  },
+  {
+    "file": "scripts/summarize_pi05_live_trial.py",
+    "source": "pi0.5/scripts/summarize_pi05_live_trial.py",
+    "sha256": "3da31c065060c541441cbb23cb1fb501ce2dd73fd0ca80a409c019d166db66b6",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/test_j7_closure_guard.py",
+    "source": "pi0.5/scripts/test_j7_closure_guard.py",
+    "sha256": "ba3fef8ff84d3ce50d410b4d3dd56590c9dbc9b94a200a289d72661ea6a58383",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/test_j7_directional_rate.py",
+    "source": "pi0.5/scripts/test_j7_directional_rate.py",
+    "sha256": "d9867e7cf2cd3fcc9bbc4f3a17e00fc42f09211bbb38704e5b9cf6415f3d2bca",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/test_openpi_act_bridge.py",
+    "source": "pi0.5/scripts/test_openpi_act_bridge.py",
+    "sha256": "59f8adc32e038db32e74100423ea6ae66ca5eb480a92349526b37c667a3a0fb7",
+    "adjusted": true
+  },
+  {
+    "file": "scripts/test_openpi_fault_hold.py",
+    "source": "pi0.5/scripts/test_openpi_fault_hold.py",
+    "sha256": "ac7ed0d707107b090062d6b583558efdee75c0c302cf071023a2fdf4c700ce7f",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/test_openpi_live_latency.py",
+    "source": "pi0.5/scripts/test_openpi_live_latency.py",
+    "sha256": "8bff3bd6f40345a48a478d3564ece19da83484847904bf490a39436ff0a88ec5",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/test_openpi_live_rtc_queue.py",
+    "source": "pi0.5/scripts/test_openpi_live_rtc_queue.py",
+    "sha256": "6da063dc28ed9e9a40d8964064a1219fcffb43143b717cb8e9080735d1582f06",
+    "adjusted": false
+  },
+  {
+    "file": "scripts/test_openpi_png_proxy.py",
+    "source": "pi0.5/scripts/test_openpi_png_proxy.py",
+    "sha256": "c90d812da7d011235c6b75161ab13e89159ac9c994be4c0bce1ad025b16c4e07",
+    "adjusted": false
+  }
+]

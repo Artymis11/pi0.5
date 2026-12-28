@@ -1,0 +1,287 @@
+{
+  "action_names": [
+    "shoulder_pan.pos",
+    "shoulder_lift.pos",
+    "elbow_flex.pos",
+    "wrist_flex.pos",
+    "wrist_yaw.pos",
+    "wrist_roll.pos",
+    "gripper.pos"
+  ],
+  "metric_units": "recorded action units",
+  "valid_suffix_steps": 22172,
+  "candidates": [
+    {
+      "optimizer_updates": 1000,
+      "validation_flow_loss": 0.004721056625165139,
+      "conditioned_j1_reversal": {
+        "windows": 647,
+        "excess_p95": 0.17301395464791564
+      },
+      "conditioned_j7_closure": {
+        "windows": 66,
+        "misses": 24,
+        "signed_delay_p50_ms": -433.33333333333337,
+        "absolute_delay_p90_ms": 1033.3333333333335
+      },
+      "conditioned_suffix_mae": [
+        2.5527358355817094,
+        7.6348956200233635,
+        7.170984356664097,
+        5.16192887187975,
+        2.739926238743192,
+        2.4101698999687433,
+        4.390230763848242
+      ],
+      "conditioned_suffix_rmse": [
+        3.5552808766691917,
+        11.166799304639198,
+        10.138434468184402,
+        7.132145231841479,
+        3.5622704210838916,
+        3.305247381294656,
+        7.162744691149587
+      ],
+      "conditioned_handoff_jump_p95": [
+        0.7599002476956539,
+        2.3183259411046566,
+        2.217178485600105,
+        1.159682577594495,
+        0.45551463825499244,
+        0.7230574614016237,
+        0.7928457263547894
+      ]
+    },
+    {
+      "optimizer_updates": 3000,
+      "validation_flow_loss": 0.004590202745469606,
+      "conditioned_j1_reversal": {
+        "windows": 647,
+        "excess_p95": 0.08809873881556453
+      },
+      "conditioned_j7_closure": {
+        "windows": 66,
+        "misses": 20,
+        "signed_delay_p50_ms": -600.0,
+        "absolute_delay_p90_ms": 1083.3333333333335
+      },
+      "conditioned_suffix_mae": [
+        2.4608270189629797,
+        6.636309069108678,
+        6.256396666327159,
+        4.856556267734977,
+        2.5300024364396148,
+        2.565100025930388,
+        3.8444775388230443
+      ],
+      "conditioned_suffix_rmse": [
+        3.3486398769893118,
+        10.594254888545196,
+        9.26444148084771,
+        6.648182314162749,
+        3.383881494076975,
+        3.4737878330526146,
+        6.3864508185715225
+      ],
+      "conditioned_handoff_jump_p95": [
+        0.40054423485343726,
+        1.348344756429367,
+        1.0727753180649866,
+        0.8461574863639162,
+        0.3731368666520876,
+        0.35304591318113204,
+        0.9235165435022588
+      ]
+    },
+    {
+      "optimizer_updates": 5000,
+      "validation_flow_loss": 0.005186845301134835,
+      "conditioned_j1_reversal": {
+        "windows": 647,
+        "excess_p95": 0.09161001885387657
+      },
+      "conditioned_j7_closure": {
+        "windows": 66,
+        "misses": 21,
+        "signed_delay_p50_ms": -266.6666666666667,
+        "absolute_delay_p90_ms": 960.0000000000002
+      },
+      "conditioned_suffix_mae": [
+        2.0074840915166416,
+        6.350335743022305,
+        5.375490734360951,
+        4.0529355166375405,
+        2.304192695287088,
+        2.3844688075927296,
+        3.3476662577705234
+      ],
+      "conditioned_suffix_rmse": [
+        2.8110093485355554,
+        9.806654348297105,
+        7.9088066965981225,
+        5.69876183434036,
+        3.1426837897183924,
+        3.2668461260085877,
+        5.579668308160088
+      ],
+      "conditioned_handoff_jump_p95": [
+        0.3977115323615756,
+        1.6081831753951599,
+        1.2627084912134867,
+        0.6497322848307759,
+        0.4060373133906402,
+        0.36376493010629746,
+        0.9571325865287267
+      ]
+    },
+    {
+      "optimizer_updates": 8000,
+      "validation_flow_loss": 0.005630448296557017,
+      "conditioned_j1_reversal": {
+        "windows": 647,
+        "excess_p95": 0.043987610650722146
+      },
+      "conditioned_j7_closure": {
+        "windows": 66,
+        "misses": 21,
+        "signed_delay_p50_ms": -100.0,
+        "absolute_delay_p90_ms": 880.0000000000002
+      },
+      "conditioned_suffix_mae": [
+        1.937262846531944,
+        5.265522454376355,
+        4.415061767162487,
+        3.4299091004385684,
+        2.151320453329331,
+        2.2231741505833464,
+        3.125702639378527
+      ],
+      "conditioned_suffix_rmse": [
+        2.6794762055990002,
+        8.253207885031898,
+        6.501428505730989,
+        4.921289608759356,
+        2.8804684207805282,
+        3.0047731629734225,
+        5.211084782676864
+      ],
+      "conditioned_handoff_jump_p95": [
+        0.3641419321237486,
+        1.3931180235642642,
+        0.9765218838308536,
+        0.66125123145464,
+        0.31448081940256745,
+        0.29892089962866664,
+        0.8475591863872696
+      ]
+    },
+    {
+      "optimizer_updates": 10000,
+      "validation_flow_loss": 0.006344894312832874,
+      "conditioned_j1_reversal": {
+        "windows": 647,
+        "excess_p95": 0.05821416316910158
+      },
+      "conditioned_j7_closure": {
+        "windows": 66,
+        "misses": 20,
+        "signed_delay_p50_ms": -200.0,
+        "absolute_delay_p90_ms": 816.6666666666667
+      },
+      "conditioned_suffix_mae": [
+        1.8938171041067928,
+        5.223279161193874,
+        4.452760085919811,
+        3.3910114550870505,
+        2.122940988511963,
+        2.1553381841946773,
+        3.1126557637604484
+      ],
+      "conditioned_suffix_rmse": [
+        2.583557959471788,
+        8.17499728083511,
+        6.5923737762709855,
+        4.873698794530873,
+        2.8863990969361004,
+        2.963025473819725,
+        5.357009290159137
+      ],
+      "conditioned_handoff_jump_p95": [
+        0.3363135899488553,
+        1.4734767323880964,
+        1.213979141490161,
+        0.7332650407455669,
+        0.3099134686246053,
+        0.3113206612838393,
+        0.7767669537593503
+      ]
+    },
+    {
+      "optimizer_updates": 13000,
+      "validation_flow_loss": 0.007577044375750142,
+      "conditioned_j1_reversal": {
+        "windows": 647,
+        "excess_p95": 0.037826341787699516
+      },
+      "conditioned_j7_closure": {
+        "windows": 66,
+        "misses": 26,
+        "signed_delay_p50_ms": -166.66666666666669,
+        "absolute_delay_p90_ms": 680.0000000000002
+      },
+      "conditioned_suffix_mae": [
+        1.778121206668054,
+        4.931711060930455,
+        4.224874782392152,
+        3.2107474790561192,
+        2.0534885083376384,
+        2.0747366466709387,
+        3.0198939479938365
+      ],
+      "conditioned_suffix_rmse": [
+        2.4660922606767937,
+        8.172060139850746,
+        6.518818162832927,
+        4.795489482458779,
+        2.80654621305799,
+        2.8912100377524017,
+        5.272594989341701
+      ],
+      "conditioned_handoff_jump_p95": [
+        0.26158549390653196,
+        1.1198268509508589,
+        0.8423126007962018,
+        0.47514570095140973,
+        0.2740289030008753,
+        0.27961624315328143,
+        0.6702328261171223
+      ]
+    }
+  ],
+  "selection": {
+    "status": "offline_candidate_selected",
+    "optimizer_updates": 10000,
+    "ranked_optimizer_updates": [
+      10000,
+      3000,
+      8000,
+      5000,
+      1000,
+      13000
+    ],
+    "priority": [
+      "fewer J7 missed closures",
+      "smaller J1 reversal excess P95",
+      "smaller J7 absolute close timing error P90",
+      "smaller six-axis action MAE",
+      "smaller held-out flow loss",
+      "earlier checkpoint"
+    ],
+    "scope": "Recorded-camera action replay. Task success and force require physical validation."
+  },
+  "full_sequence_replay": {
+    "status": "not_requested"
+  },
+  "common_rtc_windows": 657,
+  "stride": 48
+}

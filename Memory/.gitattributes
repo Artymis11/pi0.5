@@ -1,0 +1,6 @@
+* text eol=lf
+*.json -text
+*.csv -text
+*.sha256 -text
+*.py -text
+*.patch -text

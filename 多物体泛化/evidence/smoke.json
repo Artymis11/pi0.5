@@ -1,0 +1,50 @@
+{
+  "backend": "OpenPI JAX",
+  "held_out": [
+    {
+      "index": 0,
+      "shape": [
+        50,
+        7
+      ],
+      "uplink": {
+        "msgpack_bytes": 1843511,
+        "zlib_bytes": 160967
+      },
+      "downlink": {
+        "msgpack_bytes": 2887,
+        "zlib_bytes": 2825
+      }
+    },
+    {
+      "index": 13114,
+      "shape": [
+        50,
+        7
+      ],
+      "uplink": {
+        "msgpack_bytes": 1843508,
+        "zlib_bytes": 166857
+      },
+      "downlink": {
+        "msgpack_bytes": 2887,
+        "zlib_bytes": 2827
+      }
+    },
+    {
+      "index": 26228,
+      "shape": [
+        50,
+        7
+      ],
+      "uplink": {
+        "msgpack_bytes": 1843498,
+        "zlib_bytes": 162043
+      },
+      "downlink": {
+        "msgpack_bytes": 2887,
+        "zlib_bytes": 2817
+      }
+    }
+  ]
+}

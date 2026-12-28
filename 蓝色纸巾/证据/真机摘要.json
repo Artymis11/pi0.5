@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "trial_local_start": "18:35:47",
+  "recording_frames": {
+    "front": 4007,
+    "gripper": 4009
+  },
+  "outcome": "unknown",
+  "received_chunks": 280,
+  "admission_counts": {
+    "admitted": 279,
+    "discarded": 1
+  },
+  "discard_reasons": {
+    "expired_reply": 1
+  },
+  "lifecycle_events": {
+    "saved_pose_return_verified": 1,
+    "saved_pose_return_failed": 1,
+    "openpi_fault_position_unverified": 1
+  },
+  "preflight_only": {
+    "attempts": 15,
+    "valid": 15,
+    "times_ms": {
+      "observation_to_valid_reply_ms": {
+        "count": 15,
+        "mean": 264.014,
+        "p50": 193.111,
+        "p95": 577.211,
+        "max": 601.651
+      },
+      "server_infer_ms": {
+        "count": 15,
+        "mean": 101.596,
+        "p50": 101.153,
+        "p95": 108.866,
+        "max": 109.162
+      }
+    }
+  }
+}
