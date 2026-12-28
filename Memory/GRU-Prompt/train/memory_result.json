@@ -1,0 +1,11 @@
+{
+  "criterion": "reach, not switch",
+  "training_episodes": 95,
+  "heldout_episodes": 24,
+  "synthetic_orders": 144,
+  "correct_last": 144,
+  "correct_last_with_only_most_recent": 48,
+  "stop_at_four": 144,
+  "all_step_masks_correct": 144,
+  "training_loss": 0.0009578553144820035
+}

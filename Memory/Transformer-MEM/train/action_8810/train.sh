@@ -4,7 +4,7 @@
 set -euo pipefail
 : "${OPENPI_PROJECT:?}" "${OPENPI_DATA_HOME:?}" "${OPENPI_BASE_PARAMS:?}" "${HF_LEROBOT_HOME:?}"
 : "${OPENPI_ASSETS_ROOT:?}" "${OPENPI_RUN_ROOT:?}" "${OPENPI_SNAPSHOT_ROOT:?}" "${OPENPI_REPO:?}" "${MEM_NORM:?}"
-input="$(cd -- "$(dirname -- "$0")/../../../公共源码/autodl" && pwd)"
+input="$(cd -- "$(dirname -- "$0")/../../../../公共源码/autodl" && pwd)"
 python="${PYTHON:-python3}"
 repo="$OPENPI_REPO"
 run=pi05_b601rs_buttons_20261213_fullfsdp_b32

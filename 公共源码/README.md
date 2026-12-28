@@ -26,7 +26,7 @@
 
 ### 离线检查
 
-先用顶层 README 的三个命令核对任务。下面的队列单测仅需 NumPy。要重画所有图表，在仓库根目录执行第二条命令。
+先用顶层 README 的核验命令检查三个任务。下面的队列单测仅需 NumPy。要重画所有图表，在仓库根目录执行第二条命令。
 
 ```bash
 python -B -m unittest discover -s 公共源码/scripts -p "test_openpi_live_rtc_queue.py"
@@ -42,5 +42,5 @@ python -B 公共源码/plot_records.py
 - 断线恢复测试把两个计时窗口显式隔开 100 毫秒，避免 Windows 粗粒度时钟给两个模拟窗口相同截止时间。实机控制逻辑未为此改写。该测试没有覆盖两个窗口同一计时刻度的情况。
 - 本次归档只做离线核查。更换机型或环境后需要重新确认坐标方向、起点、夹爪、标定、归一化与双摄绑定。原工程的现场启动和回位验收逻辑保留。
 
-[上游 OpenPI](https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479) · [上游许可](../Memory/model/LICENSE)
+[上游 OpenPI](https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479) · [上游许可](../Memory/Transformer-MEM/model/LICENSE)
 

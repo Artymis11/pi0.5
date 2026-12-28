@@ -1,0 +1,56 @@
+[
+  {
+    "path": "button_sequence.py",
+    "original_sha256": "588b35e72922b69f488a6f648de824eb6b2d76758c8c3465a34e40d6d925eb52",
+    "published_sha256": "588b35e72922b69f488a6f648de824eb6b2d76758c8c3465a34e40d6d925eb52",
+    "adjusted": false
+  },
+  {
+    "path": "learned_return/inference_trials.py",
+    "original_sha256": "922a54ed35ba3fc86c88a40f42b35c474c27c8cde4c3e6e1071c4aa04bf1c583",
+    "published_sha256": "10b63cff40afc6fa0c3e2edc193620cbb23c9c63b1a3909a78cde73f81275258",
+    "adjusted": true
+  },
+  {
+    "path": "openpi_act_bridge.py",
+    "original_sha256": "20b93d47f1e25fb2e202ab79c449d40f352966ba2c21fe3098508cc0e481afec",
+    "published_sha256": "e622b0a59b3721382cb28b73a9ec1e13e7f763e4c3acb6427aec4bc447ba19db",
+    "adjusted": true
+  },
+  {
+    "path": "openpi_png_proxy.py",
+    "original_sha256": "fc5d1d8a58ab58bf1c5ebcd4383a7f078c2c8519162f57b00865b4574b25bc0a",
+    "published_sha256": "940864304216a874533bf42dafffbd73fdebf028bd8440bf23d7987903d585ba",
+    "adjusted": true
+  },
+  {
+    "path": "run_pi05_native_sensecraft.py",
+    "original_sha256": "1fd6daee4a0ff1ccab65c261a99822d4869d6bfb159fd398cdd886e6adadadbf",
+    "published_sha256": "cae16dbb9450548f72891064a3792e6e8e176a085f7ecabd6cc5aaca040f3196",
+    "adjusted": true
+  },
+  {
+    "path": "serve_openpi_trained_rtc_live.py",
+    "original_sha256": "020ca2fc89ce7a733a53c32f9ed8b5e1eab3c0e921c75c9e8c780508f85ac118",
+    "published_sha256": "56e0d296bcd8c1c7c01d7671327286978d9d0174ee665b4cb91802d6da747ba2",
+    "adjusted": true
+  },
+  {
+    "path": "checkpoint.sha256",
+    "original_sha256": "db0b874d06d647159bee896dccc693e2fbfb846f087b1cd8092ec58799900b49",
+    "published_sha256": "db0b874d06d647159bee896dccc693e2fbfb846f087b1cd8092ec58799900b49",
+    "adjusted": false
+  },
+  {
+    "path": "check_group_replay.py",
+    "original_sha256": "66aa7316369118e5acc31150d814d1d5afa4c279f5a91348c91596833cde1ad1",
+    "published_sha256": "e01170f956e90a247669cf449d1b82ab44e219391447d1221c5a42c616349afe",
+    "adjusted": true
+  },
+  {
+    "path": "check_policy_return.py",
+    "original_sha256": "2f7fb907f43d41c23fbf17c785952a4151701ae9398f2083f3478632e01838d3",
+    "published_sha256": "2ad6655f79494d682b1971ce8f918b29ce5049b36545b3eeb3941df2df725dcb",
+    "adjusted": true
+  }
+]

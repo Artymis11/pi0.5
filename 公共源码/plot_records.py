@@ -31,7 +31,7 @@ def loss(sub,path,mark,cap):
  parts.append(text(xx-12,158,cap,20,'#f8cb77','600','end'))
  write(parts,base/'training.svg')
 def memory():
- base=ROOT/'Memory'
+ base=ROOT/'Memory'/'Transformer-MEM'
  row=next(z for z in json.loads((base/'evidence/repair_ablation.json').read_text('utf-8-sig')) if z['step']==640)
  n=int(row['contexts'])
  parts=card('Memory   /   记忆摘要能写对几次？',f'修复微调 640 步  ·  固定 {n} 个留出上下文  ·  统计四个颜色位全部正确的次数')

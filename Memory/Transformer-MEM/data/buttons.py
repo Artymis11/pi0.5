@@ -10,7 +10,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE.parents[1] / "公共源码"
+PROJECT = HERE.parents[2] / "公共源码"
 LEGACY = HERE
 sys.path[:0] = [str(PROJECT / "scripts"), str(PROJECT / "autodl")]
 COLORS = ("pink", "gray", "yellow", "green")

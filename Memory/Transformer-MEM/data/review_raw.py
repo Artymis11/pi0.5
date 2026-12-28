@@ -11,7 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE.parents[1] / "公共源码"
+PROJECT = HERE.parents[2] / "公共源码"
 sys.path.insert(0, str(PROJECT / "scripts"))
 from recorder_gaps import recorder_gaps
 from convert_sensecraft_v3_openpi import CAMERAS, fields_for_episode, read_source, write_json

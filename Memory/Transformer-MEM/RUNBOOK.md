@@ -4,7 +4,7 @@
 
 ## 可独立运行的检查
 
-在 `Memory` 目录使用 Python 3.12、标准库运行。
+在 `Memory/Transformer-MEM` 目录使用 Python 3.12、标准库运行。
 
 ```sh
 python -B verify.py
@@ -35,7 +35,7 @@ python -B verify.py
 
 ## 训练条件和依赖
 
-依赖原项目固定的 OpenPI 版本 `215abfb217dbac7d5f1273282331b9b1866c0479`。训练需要对应的 JAX、Flax、Optax、SentencePiece、PyArrow、PyAV、Pillow、NumPy、ml_dtypes 及 zstandard。各训练阶段在独立进程中运行，当前目录为该阶段目录。将 `model`、`train` 和上层 `公共源码/autodl` 的绝对路径加入 `PYTHONPATH`。阶段目录的 `network.py`、`steps.py` 必须优先加载。
+依赖原项目固定的 OpenPI 版本 `215abfb217dbac7d5f1273282331b9b1866c0479`。训练需要对应的 JAX、Flax、Optax、SentencePiece、PyArrow、PyAV、Pillow、NumPy、ml_dtypes 及 zstandard。各训练阶段在独立进程中运行，当前目录为该阶段目录。将 `model`、`train` 和仓库根目录下的 `公共源码/autodl` 的绝对路径加入 `PYTHONPATH`。阶段目录的 `network.py`、`steps.py` 必须优先加载。
 
 - **冻结动作模型**　[train.sh](train/action_8810/train.sh) 提取原始训练参数。外部需要固定版本 OpenPI、已应用 RTC 与保存时点补丁的独立工作副本，以及 `pi05_base`、数据集、统计量和独立输出目录。针对 8,810 步运行的 [快照选择差异](train/action_8810/button_snapshots.patch) 只应用到该任务的公共代码副本。打开自动存档前核对候选为 1,000、4,000、8,810。开环对照依次使用 [frames.py](train/action_8810/frames.py)、[run.py](train/action_8810/run.py)、[score.py](train/action_8810/score.py)，其中采样器由原版本 `verify_trained_openpi` 提供。
 - **MEM 主体**　[plan_c](train/plan_c/) 从 `BASE` 指向的 `pi05_base` 目录加载初始参数，新增状态与意图投影。指定 `TOKENIZER`、`MEM_META`、`CACHE`、`SHARED`、`MEM_SNAPSHOTS`、`DEADLINE` 和 `OPENPI_WEIGHTS_ONLY_INTERIM=1`。截止时间使用 Unix 秒。训练时的资源守护由外部平台独立负责。
@@ -52,7 +52,7 @@ python -B verify.py
 | 640 步决策模型 | `MEM_WEIGHTS_640` 指向与 [源清单](inference/server/source640.json) 对应的 55 个外部张量。原版本、归一化和分词器校验保留 |
 | 接口映射 | [fit_bridge.py](inference/fit_bridge.py) 只把复算候选写至 `MEM_META`。原部署所需的 `mapping.npz` 不入库。映射沿用早期同词表实验的元数据标记，实际高层身份以 [成对清单](inference/identity_pair.json) 的 `planner` 为准 |
 | 开始前自检 | [make_holdout.py](inference/make_holdout.py) 根据私有示教准备留出片段。历史校验值保留。重建压缩包可能因浮点环境或封装差异得到不同散列，不能直接覆盖原始身份 |
-| 本机控制 | [入口](inference/client/run_pi05_native_sensecraft.py) 依赖独立 SenseCraft 运行时、校准、ACT 控制基础设施、`PI05_PROJECT`、`ACT_PROJECT`、`MEM_CONTRACT_METADATA`、`MEM_ACTION_SNAPSHOTS` 及上层 `公共源码/scripts`。运行配置、连接资料、端口与现场校准未打包 |
+| 本机控制 | [入口](inference/client/run_pi05_native_sensecraft.py) 依赖独立 SenseCraft 运行时、校准、ACT 控制基础设施、`PI05_PROJECT`、`ACT_PROJECT`、`MEM_CONTRACT_METADATA`、`MEM_ACTION_SNAPSHOTS` 及仓库根目录下的 `公共源码/scripts`。运行配置、连接资料、端口与现场校准未打包 |
 
 公开版本把控制器运行环境标识、数据位置和通道别名改为外部配置。客户端读取 `MEM_SENSECRAFT_BACKEND`、`MEM_SENSECRAFT_RUNTIME`、`MEM_SENSECRAFT_DATA`、`MEM_ACT_CHANNEL` 和 `MEM_VENDOR_CHANNEL`。两个通道名应对应同一个已标定的适配器。服务和转发端口由调用方提供。
 

@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-15",
+  "type": "physical_session",
+  "group_count": 2,
+  "complete_groups": 1,
+  "started_segments": 7,
+  "prompt_changes": 6,
+  "gru_verified": 6,
+  "physical_switch_contact": "not_measured",
+  "gru_thresholds": {
+    "low_max": 0.2,
+    "high_min": 0.8
+  },
+  "groups": [
+    {
+      "group": 1,
+      "previous_last": null,
+      "completed": true,
+      "steps": [
+        {
+          "candidates": [
+            "gray",
+            "green",
+            "pink",
+            "yellow"
+          ],
+          "selected": "gray",
+          "recorded_prompt": "Press the gray button and return home.",
+          "matching_observations": 161,
+          "predicted_chunks": 36,
+          "end_reason": "button_policy_returned",
+          "recorded_outcome": "unknown",
+          "reach": {
+            "confirmed": true,
+            "sampling": "near_peak",
+            "sample_offsets_ms": [
+              -167,
+              -67,
+              35
+            ]
+          },
+          "policy_return_verified": true,
+          "gru": {
+            "scores": {
+              "pink": 0.998342,
+              "gray": 0.002081,
+              "yellow": 0.994309,
+              "green": 0.999169,
+              "STOP": 0.001172
+            },
+            "valid": true,
+            "remaining": [
+              "green",
+              "pink",
+              "yellow"
+            ],
+            "stop": false
+          },
+          "peak_to_home_candidate_s": 7.067
+        },
+        {
+          "candidates": [
+            "green",
+            "pink",
+            "yellow"
+          ],
+          "selected": "green",
+          "recorded_prompt": "Press the green button and return home.",
+          "matching_observations": 156,
+          "predicted_chunks": 28,
+          "end_reason": "button_policy_returned",
+          "recorded_outcome": "unknown",
+          "reach": {
+            "confirmed": true,
+            "sampling": "near_peak",
+            "sample_offsets_ms": [
+              0,
+              132,
+              233
+            ]
+          },
+          "policy_return_verified": true,
+          "gru": {
+            "scores": {
+              "pink": 0.999634,
+              "gray": 0.00146,
+              "yellow": 0.996755,
+              "green": 0.001588,
+              "STOP": 0.000418
+            },
+            "valid": true,
+            "remaining": [
+              "pink",
+              "yellow"
+            ],
+            "stop": false
+          },
+          "peak_to_home_candidate_s": 5.381
+        },
+        {
+          "candidates": [
+            "pink",
+            "yellow"
+          ],
+          "selected": "pink",
+          "recorded_prompt": "Press the pink button and return home.",
+          "matching_observations": 378,
+          "predicted_chunks": 49,
+          "end_reason": "button_policy_returned",
+          "recorded_outcome": "unknown",
+          "reach": {
+            "confirmed": true,
+            "sampling": "centered",
+            "sample_offsets_ms": [
+              -201,
+              0,
+              201
+            ]
+          },
+          "policy_return_verified": true,
+          "gru": {
+            "scores": {
+              "pink": 0.000979,
+              "gray": 0.001065,
+              "yellow": 0.998914,
+              "green": 0.00079,
+              "STOP": 0.001213
+            },
+            "valid": true,
+            "remaining": [
+              "yellow"
+            ],
+            "stop": false
+          },
+          "peak_to_home_candidate_s": 7.635
+        },
+        {
+          "candidates": [
+            "yellow"
+          ],
+          "selected": "yellow",
+          "recorded_prompt": "Press the yellow button and return home.",
+          "matching_observations": 148,
+          "predicted_chunks": 36,
+          "end_reason": "button_policy_returned",
+          "recorded_outcome": "unknown",
+          "reach": {
+            "confirmed": true,
+            "sampling": "centered",
+            "sample_offsets_ms": [
+              -100,
+              0,
+              201
+            ]
+          },
+          "policy_return_verified": true,
+          "gru": {
+            "scores": {
+              "pink": 0.000239,
+              "gray": 0.000259,
+              "yellow": 0.000163,
+              "green": 0.000251,
+              "STOP": 0.999724
+            },
+            "valid": true,
+            "remaining": [],
+            "stop": true
+          },
+          "peak_to_home_candidate_s": 5.667
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "previous_last": "yellow",
+      "completed": false,
+      "steps": [
+        {
+          "candidates": [
+            "gray",
+            "green",
+            "pink"
+          ],
+          "selected": "gray",
+          "recorded_prompt": "Press the gray button and return home.",
+          "matching_observations": 313,
+          "predicted_chunks": 54,
+          "end_reason": "button_policy_returned",
+          "recorded_outcome": "unknown",
+          "reach": {
+            "confirmed": true,
+            "sampling": "near_peak",
+            "sample_offsets_ms": [
+              0,
+              133,
+              232
+            ]
+          },
+          "policy_return_verified": true,
+          "gru": {
+            "scores": {
+              "pink": 0.9976,
+              "gray": 0.001379,
+              "yellow": 0.997726,
+              "green": 0.998839,
+              "STOP": 0.001218
+            },
+            "valid": true,
+            "remaining": [
+              "green",
+              "pink",
+              "yellow"
+            ],
+            "stop": false
+          },
+          "peak_to_home_candidate_s": 6.299
+        },
+        {
+          "candidates": [
+            "green",
+            "pink",
+            "yellow"
+          ],
+          "selected": "green",
+          "recorded_prompt": "Press the green button and return home.",
+          "matching_observations": 167,
+          "predicted_chunks": 39,
+          "end_reason": "button_policy_returned",
+          "recorded_outcome": "unknown",
+          "reach": {
+            "confirmed": true,
+            "sampling": "centered",
+            "sample_offsets_ms": [
+              -295,
+              0,
+              99
+            ]
+          },
+          "policy_return_verified": true,
+          "gru": {
+            "scores": {
+              "pink": 0.999352,
+              "gray": 0.001115,
+              "yellow": 0.998275,
+              "green": 0.001191,
+              "STOP": 0.000585
+            },
+            "valid": true,
+            "remaining": [
+              "pink",
+              "yellow"
+            ],
+            "stop": false
+          },
+          "peak_to_home_candidate_s": 5.867
+        },
+        {
+          "candidates": [
+            "pink",
+            "yellow"
+          ],
+          "selected": "yellow",
+          "recorded_prompt": "Press the yellow button and return home.",
+          "matching_observations": 84,
+          "predicted_chunks": 21,
+          "end_reason": "operator_finish",
+          "recorded_outcome": "unknown",
+          "reach": null,
+          "policy_return_verified": false,
+          "gru": null
+        }
+      ]
+    }
+  ],
+  "session_end": {
+    "operator_finish": true,
+    "saved_pose_return_verified": true,
+    "disabled_and_closed": true,
+    "last_verified_remaining": [
+      "pink",
+      "yellow"
+    ]
+  }
+}
